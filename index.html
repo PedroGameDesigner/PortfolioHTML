@@ -29,6 +29,18 @@
       console.log("%c Template generated with petrapixel's layout generator.", "font-size: 14pt;");
       console.log("%c https://petrapixel.neocities.org/coding/layout-generator", "font-size: 14pt;");
     </script>
+    <script
+        src="https://code.jquery.com/jquery-3.3.1.js"
+        integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
+        crossorigin="anonymous">
+    </script>
+    <script> 
+      $(function(){
+        $("#header").load("header.html"); 
+        //$("#footer").load("footer.html"); 
+      });
+    </script> 
+
   </head>
   <body>
     <!-- The next line is a skip-to-content link for keyboard users. Do not remove it! -->
@@ -40,44 +52,7 @@
       <!-- HEADER -->
       <!-- =============================================== -->
 
-      <header>
-
-        <div class="header-top">
-          <div class="header-content">
-            <div class="header-title">PEDRO ROMERO</div>
-            <div class="header-subtitle">Game Designer</div>     	
-          </div>
-          <div class="header-social">
-            <p>
-              <a href="https://es.linkedin.com/in/pedro-romero-gonz%C3%A1lez-a47483126" target="_blank"><i class="bi bi-linkedin"></i></a>
-              <a href="https://bsky.app/profile/pedroromero94.bsky.social" target="_blank"><i class="bi bi-bluesky"></i></a>
-            </p>
-            <p>
-              <a href="mailto:pedro.game.designer@gmail.com"><i class="bi bi-envelope-fill"></i></a>
-              <a href="/resume.pdf" target="_blank"><i class="bi bi-file-earmark-person-fill"></i></a>
-            </p>
-          </div>
-        </div>
-	        
-        <div class="header-content">
-	        <!-- NAVIGATION -->
-	        <nav>
-	          <ul>
-	            <li><a href="/#bio" class="button">BIO</a></li>
-	            <li><a href="/#professional" class="button">PROFESSIONAL PROJECTS</a></li>
-
-              <li>
-	                <a href="/#personal" class="button">PERSONAL PROJECTS ⮟</a>
-	                <ul>
-	                  <li><a href="/personal-carta.html">Carta Nautica</a></li>
-	                  <li><a href="/page-b">Page B</a></li>
-	                </ul>
-	            </li>            
-	          </ul>
-	        </nav>   
-        </div>
-      </header>
-      
+      <div id="header"></div>      
   
       <main id="content"> <!-- Do NOT remove the ID here -->       
 
