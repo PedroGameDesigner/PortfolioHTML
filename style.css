@@ -425,6 +425,15 @@ main .two-columns {
   margin: 0.75em 0;
 }
 
+main .two-columns img{
+  width: 100%;
+  height: auto;
+  padding: 0px;
+  margin: 0;
+  overflow: hidden;
+}
+
+
 main ol,
 main ul {
   margin: 0.5em 0;
@@ -530,6 +539,70 @@ main h6 {
 
 .two-columns > *:last-child {
   padding-left: 0.75em;
+}
+
+/* IMG Left: */
+.text-image-left {
+  display: flex;
+}
+
+.text-image-left > * {
+  flex: 1 1 0;
+  margin: 0;
+  width: 25%;
+}
+
+.text-image-left > *:first-child {
+  padding-right: 0.75em;
+}
+
+.text-image-left > *:last-child {
+  padding-left: 0.75em;
+  flex-grow: 1.5
+}
+
+main .text-image-left {
+  margin: 0.75em 0;
+}
+
+main .text-image-left img{
+  width: 100%;
+  height: auto;
+  padding: 0px;
+  margin: 0;
+  overflow: hidden;
+}
+
+/* IMG Right: */
+.text-image-right {
+  display: flex;
+}
+
+.text-image-right > * {
+  flex: 1 1 0;
+  margin: 0;
+  width: 25%;
+}
+
+.text-image-right > *:first-child {
+  padding-right: 0.75em;
+  flex-grow: 1.5
+}
+
+.text-image-right > *:last-child {
+  padding-left: 0.75em;
+}
+
+main .text-image-right {
+  margin: 0.75em 0;
+}
+
+main .text-image-right img{
+  width: 100%;
+  height: auto;
+  padding: 0px;
+  margin: 0;
+  overflow: hidden;
 }
 
 /* -------------------------------------------------------- */
