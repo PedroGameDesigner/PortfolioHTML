@@ -639,23 +639,23 @@ main .text-image-right img{
 .images {
   display: flex;
   width: auto;
-  margin-left: -30px;
-  margin-right: -30px;
+  margin-left: 0px;
+  margin-right: 0px;
 }
 
 .images img {
   width: 100%;
   height: auto;
   padding: 0px;
-  margin: 0;
+  margin: 0px;
   overflow: hidden;
 }
 
-.images figure {
+.images figure { 
   width: 100%;
   height: auto;
-  padding: -50px;
-  margin: -10;
+  padding: 10px;
+  margin: 0px;
   overflow: hidden;
 }
 
@@ -664,7 +664,7 @@ main .text-image-right img{
   color: white;
   font-style: italic;
   font-size: 12px;
-  padding: 2px;
+  padding: 0px;
   text-align: center;
 }
 
